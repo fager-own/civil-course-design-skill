@@ -51,9 +51,11 @@ civil-course-design-skill/
 
 ## 安装与使用
 
-### 1. 安装 Python 依赖
+### 1. 克隆仓库并安装 Python 依赖
 
 ```bash
+git clone https://github.com/fager-own/civil-course-design-skill.git
+cd civil-course-design-skill
 pip install -r requirements.txt
 ```
 

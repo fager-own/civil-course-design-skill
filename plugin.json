@@ -3,6 +3,15 @@
   "displayName": "Civil Course Design Report",
   "version": "0.1.0",
   "description": "Minimalist black-and-white engineering drawing and Word/PDF report workflow for civil and structural engineering course designs.",
+  "author": {
+    "name": "fager-own",
+    "url": "https://github.com/fager-own"
+  },
+  "homepage": "https://github.com/fager-own/civil-course-design-skill",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fager-own/civil-course-design-skill"
+  },
   "suggestedPrompts": [
     "Generate a minimalist black-and-white reinforced concrete beam course design report (no TOC) from my task sheet",
     "Redraw my structural section, rebar layout, influence lines, and moment/shear envelopes in clean black-and-white style",
